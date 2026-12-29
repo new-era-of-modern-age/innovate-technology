@@ -1,0 +1,159 @@
+body {
+  margin-left: 0px;
+  margin-top: 0px;
+  font-family: arial;
+}
+
+.div-01 {
+  width: 300px;
+  vertical-align: top;
+  margin-top: 20px;
+  margin-bottom: 2px;
+  background-color: white;
+  box-shadow: 0px 0px 8px rgba(0,0,0,0.9) ;
+  padding-bottom: 10px;
+}
+
+
+.div-02 {
+  width: 300px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background-color: white;
+  box-shadow: 0px 0px 8px rgba(0,0,0,0.9) ;
+  padding-bottom: 10px;
+}
+
+.div-03 {
+  width: 300px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background-color: white;
+  box-shadow: 0px 0px 8px rgba(0,0,0,0.9) ;
+  padding-bottom: 10px;
+}
+
+.main-div {
+  background-color: rgb(247, 247, 247);
+  width: 1100px;
+  margin-left: 10px;
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-items:center;
+  margin: 0 auto;
+  margin-bottom: 400px;
+  margin-top: 10px;
+}
+
+.thumbnail {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 0px;
+  display: block;
+}
+
+.sub-div {
+  display: grid;
+  grid-template-columns: 35px 1fr;
+  vertical-align:middle;
+  align-items: center;
+  margin-left: 10px;
+  column-gap: 10px;
+}
+
+.channel-profile {
+  width: 100%;
+  border-radius: 100px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.text {
+  font-family: arial;
+  font-size: 30px;
+  font-weight: 700;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  margin-left: 10px;
+}
+
+
+
+.sub-text {
+  font-family: arial;
+  font-size: 20px;
+  color: rgb(118, 118, 118);
+  width: 100%;
+}
+
+.button {
+  background-color: rgb(0, 133, 235);
+  border: none;
+  border-radius: 2px;
+  color: white;
+  font-size: 18px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  width: 145px;
+  margin-top: 8px;
+  margin-left: 10px;
+}
+
+
+
+
+/* THIS IS THE SECOND EXERCICE */
+
+.img-02 {
+  width: 200px;
+  display: block;
+  margin-bottom: 10px;
+  }
+
+.button-02 {
+  font-size: 20px;
+  width: 600px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border: none;
+  border-radius: 50px;
+  background-color: white;
+  box-shadow: 0px 0px 8px rgba(0,0,0,0.30) ;
+  font-size: 18px;
+  color: rgb(96, 96, 96);
+  text-align: left;
+  padding-left: 20px;
+  font-weight: 500;
+  display: block;
+}
+
+
+
+.text-02, .text-01 {
+  background-color: rgba(239, 239, 239, 0.7);
+  display: inline-block;
+  margin-top: 0px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 15px;
+  padding-right: 15px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.text-01 {
+  margin-right: 20px;
+}
+
+.second-part {
+  width: 900px;
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  justify-items: center;
+  margin: 0 auto;
+  margin-bottom: 150px;
+}

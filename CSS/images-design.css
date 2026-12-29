@@ -1,0 +1,14 @@
+.images-design-01 {
+  width: 150px;
+  height: 150px;
+  border-radius: 75px;
+  object-fit:fill;
+  object-position: center;
+}
+
+.images-design-02 {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  object-position: center;
+}

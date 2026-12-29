@@ -1,0 +1,38 @@
+div {
+    display: flex;
+    align-items:center;
+    width: 100%;
+    justify-content:center;
+}
+
+/* I can also use here justify-content: left, right; 
+    02. aikhane align-items 3ta content ke vertically set korbe*
+    03. aikhane justify-content full content ke vertically align korbe
+ */
+
+.image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 100%;
+  vertical-align: middle;
+}
+
+.text {
+  font-size: 20px;
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.tweet {
+  background-color: rgb(28, 130, 255);
+  border-radius: 50px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border: none;
+  font-size: 15px;
+  margin-left: 10px;    
+}
