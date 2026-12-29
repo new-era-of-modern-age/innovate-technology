@@ -45,6 +45,18 @@
       margin-bottom: 40px;
     }
 
+@media (max-width:300px) {
+      .video-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (mid-width: 1000px) {
+      .video-grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+      }
+    }
+
     .video-time {
       font-size: 12px;
       font-weight: 500;
